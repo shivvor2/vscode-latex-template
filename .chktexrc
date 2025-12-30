@@ -1,0 +1,8 @@
+CmdLine
+{
+    -e16
+    -q
+    -n8  # Suppress warning 8 (Wrong length of dash)
+    -n22 # Suppress warning 22 (Comment not starting at beginning of line)
+    -n30 # Suppress warning 30 (Multiple spaces between words)
+}

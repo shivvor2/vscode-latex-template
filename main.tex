@@ -1,0 +1,28 @@
+\documentclass{article}
+
+% Required for LuaLaTeX/XeLaTeX to use system fonts
+\usepackage{fontspec}
+
+% Set a modern system font (ensure it's installed on your system)
+% Examples: Cambria, Carlito, Linux Libertine O
+\setmainfont{Carlito}
+
+\usepackage{lipsum} % For dummy text
+
+\title{My Document}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+This is a document compiled with LuaLaTeX. This allows for the use of any OpenType or TrueType font installed on the system.
+
+\lipsum[1-2]
+
+\section{Conclusion}
+The workflow is now configured.
+
+\end{document}

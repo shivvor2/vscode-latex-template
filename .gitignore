@@ -1,0 +1,17 @@
+# No rendered artifact, always render locally
+*.pdf
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.pdf
+
+# VS Code workspace files (if they contain user-specific paths)
+# .vscode/
